@@ -3,7 +3,7 @@
 **Yapay zekâyı kendi işinizde kullanmayı öğretiyoruz.**
 Şirketler, çalışanlar ve kendi ürününü yapmak isteyenler için uygulamalı eğitim ve danışmanlık.
 
-🌐 **[Web sitemiz](https://yapay-zeka-akademi.github.io/yapay-zeka-akademi-websitesi/)**
+🌐 **Web sitemiz: [yapayzekaakademi.com.tr](https://yapayzekaakademi.com.tr)**
 
 ## Eğitimler
 
